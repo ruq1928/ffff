@@ -1,0 +1,1910 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saudi Traditional Clothes</title>
+
+<link rel="stylesheet" href="logpop.css">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <link rel="stylesheet" href="chat.css">
+
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:'Space Grotesk','Tajawal',sans-serif;
+    background:#0F271F;
+    min-height:100vh;
+    padding:120px 28px 40px;
+    color:white;
+    overflow-x:hidden;
+    position:relative;
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+        radial-gradient(circle at 82% 35%, rgba(231,198,92,0.16), transparent 28%),
+        radial-gradient(circle at 15% 78%, rgba(255,255,255,0.05), transparent 34%);
+    pointer-events:none;
+    z-index:-2;
+}
+
+body::after{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+        radial-gradient(circle at 20% 20%, rgba(231,198,92,0.07), transparent 26%),
+        linear-gradient(180deg, rgba(15,39,31,0.12), rgba(15,39,31,0.5));
+    z-index:-1;
+    pointer-events:none;
+}
+
+/* NAVBAR */
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:999999;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    min-height:86px;
+    padding:8px 4%;
+    background:rgba(15,39,31,0.58);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(255,255,255,0.06);
+    color:white;
+    overflow:visible;
+}
+
+.logo img{
+    width:80px;
+    height:auto;
+    display:block;
+}
+
+.nvl{
+    list-style:none;
+    display:flex;
+    gap:18px;
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+.nvl li a{
+    position:relative;
+    color:white;
+    font-size:13px;
+    text-decoration:none;
+    font-weight:700;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    white-space:nowrap;
+}
+
+.nvl li a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:0;
+    height:2px;
+    background:#E7C65C;
+    transition:width .3s ease;
+}
+
+.nvl li a:hover::after{
+    width:100%;
+}
+
+.nvr{
+    display:flex;
+    align-items:center;
+    gap:16px;
+}
+
+.sbx{
+    position:relative;
+    width:42px;
+    height:42px;
+    overflow:visible;
+    transition:width .4s ease,background .3s ease,box-shadow .3s ease;
+    display:flex;
+    margin-right:4px;
+    align-items:center;
+    flex-shrink:0;
+}
+
+.sbx.active{
+    width:160px;
+    background:#fff;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+    border-radius:30px;
+}
+
+.sin{
+    width:100%;
+    height:100%;
+    border:none;
+    outline:none;
+    background:transparent;
+    padding:0 70px 0 14px;
+    font-size:14px;
+    font-family:inherit;
+    color:#111;
+    opacity:0;
+    pointer-events:none;
+    transition:opacity .2s ease;
+}
+
+.sbx.active .sin{
+    opacity:1;
+    pointer-events:auto;
+}
+
+.sic{
+    position:absolute;
+    right:12px;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:20px;
+    line-height:1;
+    color:white;
+    cursor:pointer;
+    transition:.3s ease;
+}
+
+.sic:hover{
+    color:#FBC02D;
+    transform:translateY(-50%) scale(.92);
+}
+
+.sbt,
+.clr{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:18px;
+    cursor:pointer;
+    opacity:0;
+    pointer-events:none;
+    transition:.3s ease;
+    color:#123126;
+    user-select:none;
+}
+
+.sbt{
+    right:38px;
+}
+
+.clr{
+    right:12px;
+}
+
+.sbt:hover,
+.clr:hover{
+    color:#FBC02D;
+}
+
+.sbx.active .sbt,
+.sbx.active .clr{
+    opacity:1;
+    pointer-events:auto;
+}
+
+.sbx.active .sic{
+    opacity:0;
+    pointer-events:none;
+}
+
+.smsg{
+    position:absolute;
+    top:48px;
+    left:14px;
+    font-size:12px;
+    color:#d32f2f;
+    opacity:0;
+    transition:.3s ease;
+    pointer-events:none;
+}
+
+.lgw{
+    position:relative;
+    width:42px;
+    height:42px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-right:4px;
+}
+
+.lgb{
+    width:42px;
+    height:42px;
+    border:none;
+    background:transparent;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    padding:0;
+}
+
+.lgi{
+    font-size:20px;
+    color:white;
+    transition:.3s ease;
+}
+
+.lgb:hover .lgi{
+    color:#E7C65C;
+    transform:scale(.9);
+}
+
+.lgd{
+    position:absolute;
+    top:58px;
+    right:0;
+    width:190px;
+    padding:8px;
+    display:none;
+    flex-direction:column;
+    gap:8px;
+    background:rgba(15,39,31,.92);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(231,198,92,.18);
+    border-radius:22px;
+    box-shadow:0 12px 35px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.03) inset;
+    overflow:hidden;
+    z-index:9999999;
+}
+
+.lgd button{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    border:none;
+    background:transparent;
+    color:white;
+    padding:13px 15px;
+    border-radius:14px;
+    font-size:14px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.35s;
+}
+
+.lgd button:hover{
+    background:rgba(231,198,92,.12);
+    color:#E7C65C;
+    transform:translateX(6px);
+    padding-left:20px;
+}
+
+.abx{
+    position:relative;
+}
+
+.amn{
+    position:relative;
+    z-index:999999;
+    margin-left:5px;
+}
+
+.uib{
+    width:42px;
+    height:42px;
+    border:none;
+    border-radius:50%;
+    background:#FBC02D;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    transition:.3s ease;
+    overflow:hidden;
+}
+
+.uib span{
+    font-size:28px;
+    color:#111;
+}
+
+.uib:hover{
+    background:#FFE082;
+    transform:scale(1.05);
+}
+
+.acd{
+    position:absolute;
+    top:58px;
+    right:0;
+    width:190px;
+    padding:8px;
+    display:none;
+    flex-direction:column;
+    gap:8px;
+    background:rgba(15,39,31,.92);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(231,198,92,.18);
+    border-radius:22px;
+    box-shadow:0 12px 35px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.03) inset;
+    overflow:hidden;
+    z-index:9999999;
+}
+
+.acd a,
+.acd button{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    border:none;
+    background:transparent;
+    color:white;
+    padding:13px 15px;
+    border-radius:14px;
+    font-size:14px;
+    font-weight:600;
+    cursor:pointer;
+    text-decoration:none;
+    transition:.35s;
+}
+
+.acd a:hover,
+.acd button:hover{
+    background:rgba(231,198,92,.12);
+    color:#E7C65C;
+    transform:translateX(6px);
+    padding-left:20px;
+}
+
+.btn{
+    padding:8px 16px;
+    color:white;
+    font-weight:600;
+    border-radius:6px;
+    text-decoration:none;
+    transition:.3s ease;
+}
+
+.btn:hover{
+    color:#E7C65C;
+    transform:scale(.9);
+}
+
+.nav-avatar{
+    width:100%;
+    height:100%;
+    border-radius:50%;
+    object-fit:cover;
+    display:none;
+}
+
+header{
+    overflow:visible;
+}
+
+/* ANIMATION */
+.slide-out{
+    animation:slideOut 0.45s ease forwards;
+}
+
+.slide-in{
+    animation:slideIn 0.45s ease forwards;
+}
+
+@keyframes slideOut{
+    0%{
+        transform:translateX(0);
+        opacity:1;
+    }
+
+    100%{
+        transform:translateX(-60px);
+        opacity:0;
+    }
+}
+
+@keyframes slideIn{
+    0%{
+        transform:translateX(60px);
+        opacity:0;
+    }
+
+    100%{
+        transform:translateX(0);
+        opacity:1;
+    }
+}
+
+/* BACK BUTTON */
+.back-btn{
+    position:fixed;
+    top:105px;
+    left:24px;
+    width:68px;
+    height:68px;
+    border:none;
+    border-radius:50%;
+    background:rgba(255,255,255,0.10);
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:28px;
+    cursor:pointer;
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,0.12);
+    box-shadow:
+        0 18px 35px rgba(0,0,0,0.28),
+        0 0 30px rgba(231,198,92,0.06);
+    transition:0.28s ease;
+    z-index:999;
+}
+
+.back-btn:hover{
+    background:#E7C65C;
+    color:#111;
+    transform:translateY(-3px) scale(1.04);
+}
+
+/* CART */
+.cart-btn{
+    position:fixed;
+    top:105px;
+    right:24px;
+    width:76px;
+    height:76px;
+    border:none;
+    border-radius:50%;
+    background:rgba(255,255,255,0.10);
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:32px;
+    cursor:pointer;
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,0.12);
+    box-shadow:
+        0 18px 35px rgba(0,0,0,0.28),
+        0 0 30px rgba(231,198,92,0.06);
+    transition:0.28s ease;
+    z-index:999;
+}
+
+.cart-btn:hover{
+    background:#E7C65C;
+    color:#111;
+    transform:translateY(-3px) scale(1.04);
+}
+
+.toast{
+    position:fixed;
+    bottom:30px;
+    left:50%;
+    transform:translateX(-50%) translateY(20px);
+    background:rgba(255,255,255,.10);
+    color:white;
+    padding:16px 24px;
+    border-radius:18px;
+    font-size:15px;
+    font-weight:700;
+    border:1px solid rgba(255,255,255,.10);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    box-shadow:0 18px 35px rgba(0,0,0,.28),0 0 25px rgba(231,198,92,.08);
+    opacity:0;
+    pointer-events:none;
+    transition:.4s ease;
+    z-index:999999;
+}
+
+.toast.show{
+    opacity:1;
+    transform:translateX(-50%) translateY(0);
+}
+
+/* PAGE HERO */
+.page-header{
+    width:min(1450px,100%);
+    margin:0 auto 40px;
+}
+
+.hero-card{
+    position:relative;
+    overflow:hidden;
+    padding:50px;
+    border-radius:38px;
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.08);
+    box-shadow:
+        0 25px 60px rgba(0,0,0,0.40),
+        0 0 40px rgba(231,198,92,0.08);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+}
+
+.hero-card::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(231,198,92,0.12), transparent 20%),
+        radial-gradient(circle at 12% 80%, rgba(255,255,255,0.05), transparent 25%);
+    pointer-events:none;
+}
+
+.page-kicker{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:rgba(255,255,255,0.88);
+    margin-bottom:18px;
+}
+
+.page-kicker::before{
+    content:"";
+    width:36px;
+    height:2px;
+    border-radius:999px;
+    background:#E7C65C;
+}
+
+.page-title{
+    font-size:clamp(48px,7vw,88px);
+    line-height:0.92;
+    letter-spacing:-3px;
+    font-weight:800;
+    margin-bottom:18px;
+}
+
+.page-title span{
+    color:#E7C65C;
+}
+
+.page-desc{
+    max-width:760px;
+    color:rgba(255,255,255,0.82);
+    line-height:1.9;
+    font-size:17px;
+}
+
+/* FILTER BAR */
+.top-bar{
+    width:min(1450px,100%);
+    margin:0 auto 24px;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:18px;
+}
+
+/* BUTTONS */
+.top-bar .btn,
+.sort-btn{
+    border:none;
+    padding:15px 24px;
+    border-radius:18px;
+    background:linear-gradient(180deg,#0b3d2f 0%, #052d25 100%);
+    color:white;
+    font-size:15px;
+    font-weight:700;
+    cursor:pointer;
+    transition:0.25s ease;
+    box-shadow:0 14px 28px rgba(0,0,0,0.24);
+}
+
+.top-bar .btn:hover,
+.sort-btn:hover{
+    background:#E7C65C;
+    color:#111;
+    transform:translateY(-2px);
+}
+
+/* MENUS */
+.menu-box{
+    display:none;
+    width:340px;
+    margin:0 auto 26px;
+    padding:22px;
+    border-radius:28px;
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.08);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    box-shadow:
+        0 20px 45px rgba(0,0,0,0.30),
+        0 0 30px rgba(231,198,92,0.06);
+    animation:fadeIn .25s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(-8px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.menu-box h3{
+    margin-bottom:14px;
+    margin-top:18px;
+    font-size:17px;
+    color:#E7C65C;
+}
+
+.menu-box label{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:12px;
+    color:white;
+}
+
+.menu-box input[type="checkbox"]{
+    accent-color:#E7C65C;
+}
+
+/* FILTER COLORS */
+.filter-color-circle{
+    width:24px;
+    height:24px;
+    border-radius:50%;
+    cursor:pointer;
+    border:2px solid rgba(255,255,255,0.5);
+    transition:0.25s ease;
+}
+
+.filter-color-circle:hover{
+    transform:scale(1.12);
+}
+
+.filter-color-circle.active{
+    outline:3px solid #E7C65C;
+}
+
+/* PRODUCTS */
+.products-grid{
+    width:min(1450px,100%);
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(2, minmax(0,1fr));
+    gap:28px;
+}
+
+/* CARD */
+.product{
+    position:relative;
+    overflow:hidden;
+    border-radius:34px;
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.08);
+    box-shadow:
+        0 25px 60px rgba(0,0,0,0.30),
+        0 0 34px rgba(231,198,92,0.05);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    transition:
+        transform .32s ease,
+        border-color .32s ease,
+        box-shadow .32s ease;
+    text-decoration:none;
+    color:inherit;
+}
+
+.product::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+        radial-gradient(circle at top left, rgba(231,198,92,0.14), transparent 28%),
+        linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.05) 50%, transparent 100%);
+    opacity:0;
+    transition:opacity .3s ease;
+    pointer-events:none;
+}
+
+.product:hover{
+    transform:translateY(-8px);
+    border-color:rgba(231,198,92,0.32);
+    box-shadow:
+        0 30px 65px rgba(0,0,0,0.38),
+        0 0 0 3px rgba(231,198,92,0.08);
+}
+
+.product:hover::before{
+    opacity:1;
+}
+
+/* IMAGE */
+.product img{
+    width:100%;
+    height:360px;
+    object-fit:cover;
+    display:block;
+    transition:
+        transform .45s ease,
+        filter .45s ease;
+    filter:saturate(1.04) contrast(1.02);
+}
+
+.product:hover img{
+    transform:scale(1.06);
+    filter:saturate(1.12) contrast(1.05);
+}
+
+/* PRODUCT HEADER */
+.product-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:14px;
+    padding:22px 24px;
+    background:rgba(8,24,18,0.92);
+    border-top:1px solid rgba(255,255,255,0.06);
+}
+
+.product-header span:first-child{
+    color:white;
+    font-size:20px;
+    font-weight:700;
+}
+
+.product-header span:last-child{
+    color:#E7C65C;
+    font-size:18px;
+    font-weight:800;
+}
+
+/* COLOR BAR */
+.color-bar{
+    position:absolute;
+    top:18px;
+    left:18px;
+    display:flex;
+    gap:8px;
+    z-index:10;
+}
+
+.color-circle{
+    width:20px;
+    height:20px;
+    border-radius:50%;
+    border:2px solid rgba(255,255,255,0.8);
+    cursor:pointer;
+    transition:0.22s ease;
+}
+
+.color-circle:hover{
+    transform:scale(1.16);
+}
+
+<!-- VISITOR ASSISTANT HTML -->
+<div class="cw">
+<button class="ct" onclick="tc()" aria-label="Open visitor assistant"></button>
+<div class="cb" id="idcb">
+<div class="ch">
+<span id="cbTitle">Visitor Assistant</span>
+<div class="ha">
+<button class="rb" onclick="resetc()" id="cbReset">Reset</button>
+<button class="cc" onclick="tc()">✕</button>
+</div>
+</div>
+<div class="cm" id="ctm"></div>
+<div class="sq" id="sqs"></div>
+<div class="cia">
+<input type="text" id="uin" placeholder="Ask a question...">
+<button onclick="sme()" id="cbSend">Send</button>
+</div>
+</div>
+</div>
+
+/* FOOTER */
+.ftr{
+    width:calc(100% + 56px);
+    margin-left:-28px;
+    margin-right:-28px;
+    margin-bottom:-40px;
+    background:#123126;
+    padding:55px 20px;
+    margin-top:100px;
+    border-top:1px solid rgba(255,255,255,.08);
+}
+
+.ftc{
+    max-width:1200px;
+    margin:auto;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:30px;
+}
+
+.ftl{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:14px;
+}
+
+.ftl img{
+    width:72px;
+    height:auto;
+}
+
+.ftl h3{
+    color:white;
+    font-size:28px;
+    font-weight:700;
+    margin:0;
+    letter-spacing:1.5px;
+}
+
+.ftg{
+    color:white;
+    font-size:16px;
+    opacity:.75;
+    margin:0;
+    max-width:600px;
+    line-height:1.9;
+}
+
+.fln{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:35px;
+    margin-top:10px;
+}
+
+.fln a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:500;
+    position:relative;
+    transition:all .35s ease;
+}
+
+.fln a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-7px;
+    width:0;
+    height:1.8px;
+    background:#FBC02D;
+    transition:width .35s ease;
+}
+
+.fln a:hover::after{
+    width:100%;
+}
+
+.fln a:hover{
+    color:#E7C65C;
+}
+
+.fso{
+    display:flex;
+    gap:18px;
+    justify-content:center;
+    margin-top:10px;
+}
+
+.fso a{
+    width:48px;
+    height:48px;
+    border:1px solid rgba(15,39,31,.12);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:18px;
+    text-decoration:none;
+    background:transparent;
+    transition:all .35s ease;
+}
+
+.fso a:hover{
+    background:#E7C65C;
+    color:white;
+    border-color:#E7C65C;
+    transform:translateY(-3px) scale(1.05);
+}
+
+.fcp{
+    font-size:14px;
+    color:white;
+    opacity:.55;
+    margin-top:25px;
+    letter-spacing:.5px;
+}
+
+.ftl a{
+    text-decoration:none;
+}
+
+/* CHATBOT */
+.cw{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    z-index:999999;
+    font-family:'Poppins',sans-serif;
+}
+
+.ct{
+    width:74px;
+    height:74px;
+    border:none;
+    border-radius:50%;
+    background:linear-gradient(180deg,#0b3d2f 0%,#052d25 100%);
+    color:white;
+    cursor:pointer;
+    box-shadow:0 14px 30px rgba(0,0,0,.28);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+}
+
+.ct::before{
+    content:"🏆";
+    font-size:32px;
+}
+
+.ct::after{
+    content:"";
+    position:absolute;
+    inset:6px;
+    border:1px solid rgba(255,255,255,.22);
+    border-radius:50%;
+}
+
+.cb{
+    width:390px;
+    background:rgba(255,255,255,.98);
+    border-radius:24px;
+    overflow:hidden;
+    display:none;
+    margin-bottom:14px;
+    box-shadow:0 18px 36px rgba(0,0,0,.24);
+    border:1px solid rgba(255,255,255,.22);
+}
+
+.ch{
+    background:linear-gradient(180deg,#0b3d2f 0%,#052d25 100%);
+    color:white;
+    padding:16px 18px;
+    font-size:18px;
+    font-weight:700;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.ha{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.rb,
+.cc{
+    border:none;
+    cursor:pointer;
+    font-family:'Poppins',sans-serif;
+}
+
+.rb{
+    background:rgba(255,255,255,.16);
+    color:white;
+    border-radius:16px;
+    padding:6px 10px;
+    font-size:12px;
+    font-weight:600;
+}
+
+.cc{
+    background:transparent;
+    color:white;
+    font-size:18px;
+}
+
+.cm{
+    height:300px;
+    overflow-y:auto;
+    padding:14px;
+    background:#f8f8f8;
+}
+
+.bm,
+.um{
+    padding:10px 12px;
+    border-radius:14px;
+    margin-bottom:10px;
+    max-width:90%;
+    line-height:1.5;
+    font-size:14px;
+    word-break:break-word;
+}
+
+.bm{
+    background:#e8f3f0;
+    color:#1f1f1f;
+}
+
+.um{
+    background:#052d25;
+    color:white;
+    margin-left:auto;
+}
+
+.ft{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-top:10px;
+}
+
+.ft button{
+    background:#edf5f2;
+    border:none;
+    border-radius:18px;
+    padding:8px 12px;
+    font-size:12px;
+    cursor:pointer;
+    font-family:'Poppins',sans-serif;
+    color:#1f1f1f;
+    transition:.2s ease;
+}
+
+.ft button:hover{
+    background:#dcece6;
+}
+
+.sq{
+    display:none;
+}
+
+.cia{
+    display:flex;
+    border-top:1px solid #ddd;
+}
+
+.cia input{
+    flex:1;
+    padding:12px;
+    border:none;
+    outline:none;
+    font-size:14px;
+    font-family:'Poppins',sans-serif;
+}
+
+.cia button{
+    background:#052d25;
+    color:white;
+    border:none;
+    padding:0 18px;
+    cursor:pointer;
+    font-family:'Poppins',sans-serif;
+}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+    .nvl{
+        gap:10px;
+    }
+
+    .nvl li a{
+        font-size:11px;
+    }
+}
+
+@media(max-width:950px){
+    .products-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero-card{
+        padding:34px 24px;
+    }
+
+    .page-title{
+        font-size:54px;
+        letter-spacing:-2px;
+    }
+
+    .product img{
+        height:300px;
+    }
+}
+
+@media(max-width:900px){
+    .nvl{
+        display:none;
+    }
+
+    .products-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero-card{
+        padding:32px 24px;
+    }
+}
+
+@media(max-width:650px){
+    body{
+        padding:120px 18px 30px;
+    }
+
+    .back-btn{
+        width:58px;
+        height:58px;
+        font-size:24px;
+    }
+
+    .cart-btn{
+        width:62px;
+        height:62px;
+        font-size:26px;
+    }
+
+    .menu-box{
+        width:100%;
+    }
+
+    .product-header{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .product img{
+        height:260px;
+    }
+}
+
+@media(max-width:480px){
+    .cb{
+        width:320px;
+    }
+
+    .ct{
+        width:66px;
+        height:66px;
+    }
+
+    .cw{
+        right:16px;
+        bottom:16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav class="navbar">
+<div class="logo">
+<a href="hero1.html">
+<img src="logo1.png" alt="Logo">
+</a>
+</div>
+
+<ul class="nvl">
+<li><a href="hero1.html">Home</a></li>
+<li><a href="hero1.html#citiess">Hosted cities</a></li>
+<li><a href="hero1.html#groups-section">Group Stage</a></li>
+<li><a href="hero1.html#matches-section">Fixtures</a></li>
+<li><a href="hero1.html#news">News</a></li>
+<li><a href="Shop Page.html">Shop</a></li>
+<li><a href="VisitorGuide1.html">Visitor Guide</a></li>
+<li id="wallet-nav" style="display:none;">
+<a href="tic1.html">Wallet</a>
+</li>
+</ul>
+
+<div class="nvr">
+
+<div class="sbx" id="searchBox">
+<input type="text" class="sin" id="searchInput" placeholder="Search...">
+<span class="sbt material-symbols-outlined" id="searchSubmit">search</span>
+<span class="clr material-symbols-outlined" id="clearBtn">close</span>
+<span class="sic material-symbols-outlined" id="searchOpen">search</span>
+<div class="smsg" id="searchMessage"></div>
+</div>
+
+<div class="lgw" id="langBox">
+<button class="lgb" id="langBtn" type="button">
+<span class="material-symbols-outlined lgi">language</span>
+</button>
+<div class="lgd" id="langDropdown">
+<button type="button" data-lang="en">English</button>
+<button type="button" data-lang="ar">العربية</button>
+</div>
+</div>
+
+<div class="abx" id="accountBox">
+<a href="#" class="login btn" id="openLogin">Login</a>
+
+<div class="amn" id="accountMenu" style="display:none;">
+<button class="uib" id="accountNameBtn">
+<img id="navAvatar" class="nav-avatar" src="" alt="Profile">
+<span id="navAvatarIcon" class="material-symbols-outlined">account_circle</span>
+</button>
+
+<div class="acd" id="accountDropdown" style="display:none;">
+<a href="profile.html">My Profile</a>
+<button id="signOutBtn">Sign out</button>
+</div>
+</div>
+</div>
+
+</div>
+</nav>
+</header>
+
+<!-- POPUP -->
+<div class="ovr" id="pop">
+<div class="crd spl">
+<span class="close" aria-label="Close">&times;</span>
+<div class="img" aria-hidden="true"></div>
+<div class="pnl">
+<h2 class="ttl">Welcome back!</h2>
+<p class="sub">Login to continue</p>
+<div class="msg" id="formMsg" style="display: none;"></div>
+<input type="email" id="loginEmail" placeholder="Email">
+<input type="password" id="loginPassword" placeholder="Password">
+<a href="forget.html" class="fgt">Forgot password?</a>
+<a href="sellerlogin.html" class="stf">Staff Login</a>
+<p class="sgn">
+Don’t have an account? <a href="signup.html">Create one</a>
+</p>
+<button type="button" id="loginBtn">Login</button>
+</div>
+</div>
+</div>
+
+<button class="back-btn" onclick="goBack()">←</button>
+
+<button class="cart-btn" onclick="goToCheckout()">
+🛒
+</button>
+
+<div id="toast" class="toast">Product added successfully</div>
+
+<section class="page-header">
+
+    <div class="hero-card">
+
+        <div class="page-kicker">
+            Saudi Heritage Collection
+        </div>
+
+        <h1 class="page-title">
+            Traditional <span>Fashion</span>
+        </h1>
+
+        <p class="page-desc">
+            Explore premium Saudi traditional clothing inspired by timeless heritage,
+            elegant craftsmanship, and authentic cultural identity with a modern
+            Saudi 2034 visual experience.
+        </p>
+
+    </div>
+
+</section>
+
+<div class="top-bar">
+
+    <button class="btn" onclick="toggleMenu('filterMenu')">
+        ⏷ Filter
+    </button>
+
+    <button class="btn" onclick="toggleMenu('sortMenu')">
+        ⇅ Sort
+    </button>
+
+</div>
+
+<!-- FILTER MENU -->
+<div id="filterMenu" class="menu-box">
+
+    <h3>Filter by Gender</h3>
+
+    <label>
+        <input type="checkbox" value="male" class="gender-filter">
+        Male
+    </label>
+
+    <label>
+        <input type="checkbox" value="female" class="gender-filter">
+        Female
+    </label>
+
+    <h3>Filter by Category</h3>
+
+    <label>
+        <input type="checkbox" value="shoes" class="category-filter">
+        Shoes
+    </label>
+
+    <label>
+        <input type="checkbox" value="clothes" class="category-filter">
+        Clothes
+    </label>
+
+    <label>
+        <input type="checkbox" value="head" class="category-filter">
+        Headwear
+    </label>
+
+    <h3>Filter by Color</h3>
+
+    <div style="margin-top:10px; display:flex; gap:12px; flex-wrap:wrap;">
+
+        <span class="filter-color-circle" data-color="red" style="background:#d40000;"></span>
+        <span class="filter-color-circle" data-color="white" style="background:#ffffff;"></span>
+        <span class="filter-color-circle" data-color="black" style="background:#000000;"></span>
+        <span class="filter-color-circle" data-color="brown" style="background:#7a4a1e;"></span>
+        <span class="filter-color-circle" data-color="beige" style="background:#e8d7b9;"></span>
+
+    </div>
+
+</div>
+
+<!-- SORT MENU -->
+<div id="sortMenu" class="menu-box">
+
+    <h3>Sort by Price</h3>
+
+    <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:10px;">
+
+        <button class="sort-btn" onclick="sortProducts('asc')">
+            Low → High
+        </button>
+
+        <button class="sort-btn" onclick="sortProducts('desc')">
+            High → Low
+        </button>
+
+    </div>
+
+</div>
+
+<div class="products-grid" id="products">
+
+<!-- BISHT -->
+<a href="Bisht.html"
+class="product"
+data-category="clothes"
+data-colors="black,white,brown"
+data-price="100"
+data-type="bisht"
+data-gender="male">
+
+    <div class="color-bar">
+
+        <span class="color-circle"
+        data-color="black"
+        style="background:#000"></span>
+
+        <span class="color-circle"
+        data-color="white"
+        style="background:#fff"></span>
+
+        <span class="color-circle"
+        data-color="brown"
+        style="background:#7a4a1e"></span>
+
+    </div>
+
+    <img class="main-img" src="Bisht1 Photo.jpg" alt="Bisht with Gold Trim">
+
+    <div class="product-header">
+        <span>Bisht with Gold Trim</span>
+        <span>100$</span>
+    </div>
+
+</a>
+
+<!-- SANDALS -->
+<a href="Sandals.html"
+class="product"
+data-category="shoes"
+data-colors="black,beige"
+data-price="40"
+data-type="sandals"
+data-gender="male">
+
+    <div class="color-bar">
+
+        <span class="color-circle"
+        data-color="black"
+        style="background:#000"></span>
+
+        <span class="color-circle"
+        data-color="beige"
+        style="background:#e8d7b9"></span>
+
+    </div>
+
+    <img class="main-img" src="Sandal1 Photo.jpg" alt="Traditional Leather Sandals">
+
+    <div class="product-header">
+        <span>Traditional Leather Sandals</span>
+        <span>40$</span>
+    </div>
+
+</a>
+
+<!-- THOBE -->
+<a href="Thobe.html"
+class="product"
+data-category="clothes"
+data-colors="white"
+data-price="60"
+data-type="thobe"
+data-gender="male">
+
+    <img class="main-img" src="Thobe Photo.jpg" alt="Classic White Thobe">
+
+    <div class="product-header">
+        <span>Classic White Thobe</span>
+        <span>60$</span>
+    </div>
+
+</a>
+
+<!-- SHEMAGH -->
+<a href="Shemagh.html"
+class="product"
+data-category="head"
+data-colors="red"
+data-price="50"
+data-type="shemagh"
+data-gender="male">
+
+    <img class="main-img" src="Shemagh Photo.jpg" alt="Red Shemagh Premium">
+
+    <div class="product-header">
+        <span>Red Shemagh Premium</span>
+        <span>50$</span>
+    </div>
+
+</a>
+
+<!-- NASHL -->
+<a href="Nashl.html"
+class="product"
+data-category="clothes"
+data-colors="black"
+data-price="70"
+data-type="nashl"
+data-gender="female">
+
+    <img class="main-img" src="Nashl Photo.jpg" alt="Najdi Nashl">
+
+    <div class="product-header">
+        <span>Najdi Nashl</span>
+        <span>70$</span>
+    </div>
+
+</a>
+
+<!-- ABAYA -->
+<a href="Abaya.html"
+class="product"
+data-category="clothes"
+data-colors="black"
+data-price="50"
+data-type="abaya"
+data-gender="female">
+
+    <img class="main-img" src="Abaya Photo.jpg" alt="Abaya">
+
+    <div class="product-header">
+        <span>Abaya</span>
+        <span>50$</span>
+    </div>
+
+</a>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="ftr">
+<div class="ftc">
+<div class="ftl">
+<a href="hero1.html">
+<img src="logo1.png" alt="Saudi 2034 Logo">
+<h3>Saudi 2034</h3>
+</a>
+</div>
+<p class="ftg">
+Your gateway to the FIFA World Cup Saudi Arabia 2034.
+</p>
+<div class="fln">
+<a href="hero1.html">Home</a>
+<a href="hero1.html#news">News</a>
+<a href="hero1.html#citiess">Hosted Cities</a>
+<a href="hero1.html#groups-section">Group Stage</a>
+<a href="hero1.html#matches-section">Fixtures</a>
+<a href="VisitorGuide1.html">Visitor Guide</a>
+</div>
+<div class="fso">
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fab fa-x-twitter"></i></a>
+<a href="#"><i class="fab fa-youtube"></i></a>
+<a href="conact.html"><i class="fas fa-envelope"></i></a>
+</div>
+<p class="fcp">
+© 2026 Saudi 2034. All rights reserved.
+</p>
+</div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="search.js"></script>
+<script src="loginpop.js"></script>
+<script src="nameshow.js"></script>
+
+<!-- ========================= ORIGINAL PAGE JS ========================= -->
+<script>
+const colorImages = {
+    bisht: {
+        black: "Bisht1 Photo.jpg",
+        white: "Bisht2 Photo.jpg",
+        brown: "Bisht3 Photo.jpg"
+    },
+
+    sandals: {
+        black: "Sandal1 Photo.jpg",
+        beige: "Sandal2 Photo.jpg"
+    }
+};
+
+const products = document.querySelectorAll(".product");
+const circles = document.querySelectorAll(".color-circle");
+const selectedColor = {};
+
+/* Hover Animation */
+products.forEach(product => {
+    const type = product.dataset.type;
+
+    if (type === "bisht" || type === "sandals") {
+        product.addEventListener("mouseenter", () => {
+            product.classList.add("animate-slide");
+        });
+
+        product.addEventListener("mouseleave", () => {
+            product.classList.remove("animate-slide");
+        });
+    }
+});
+
+/* Default Color on Hover */
+products.forEach(product => {
+    product.addEventListener("mouseenter", () => {
+        const type = product.dataset.type;
+
+        if (!type || selectedColor[type]) return;
+
+        const defaultColor = product.dataset.colors?.split(",")[0];
+
+        if (defaultColor && colorImages[type]?.[defaultColor]) {
+            product.querySelector(".main-img").src =
+            colorImages[type][defaultColor];
+        }
+    });
+});
+
+/* Color Change on Hover + Click */
+circles.forEach(circle => {
+    circle.addEventListener("mouseenter", () => {
+        const color = circle.dataset.color;
+        const product = circle.closest(".product");
+        const type = product.dataset.type;
+
+        if (colorImages[type]?.[color]) {
+            product.querySelector(".main-img").src =
+            colorImages[type][color];
+        }
+    });
+
+    circle.addEventListener("click", (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+
+        const color = circle.dataset.color;
+        const product = circle.closest(".product");
+        const type = product.dataset.type;
+
+        selectedColor[type] = color;
+
+        if (colorImages[type]?.[color]) {
+            product.querySelector(".main-img").src =
+            colorImages[type][color];
+        }
+    });
+});
+</script>
+
+<script>
+/* Back Button */
+function goBack() {
+    window.location.href = "Shop Page.html";
+}
+
+/* Auto Slideshow */
+const autoImages = {
+    bisht: [
+        "Bisht1 Photo.jpg",
+        "Bisht2 Photo.jpg",
+        "Bisht3 Photo.jpg"
+    ],
+
+    sandals: [
+        "Sandal1 Photo.jpg",
+        "Sandal2 Photo.jpg"
+    ]
+};
+
+document.querySelectorAll(".product").forEach(product => {
+    const type = product.dataset.type;
+
+    if (!autoImages[type]) return;
+
+    let index = 0;
+    const img = product.querySelector(".main-img");
+
+    setInterval(() => {
+        img.classList.remove("slide-in");
+        img.classList.add("slide-out");
+
+        setTimeout(() => {
+            index = (index + 1) % autoImages[type].length;
+            img.src = autoImages[type][index];
+            img.classList.remove("slide-out");
+            img.classList.add("slide-in");
+        }, 450);
+
+    }, 2000);
+});
+
+/* Toggle Menus */
+function toggleMenu(id) {
+    const menu = document.getElementById(id);
+
+    menu.style.display =
+    (menu.style.display === "block")
+    ? "none"
+    : "block";
+}
+
+/* Sorting */
+let originalOrder =
+Array.from(document.getElementById("products").children);
+
+let currentSort = "default";
+
+function sortProducts(order) {
+    const container =
+    document.getElementById("products");
+
+    let items =
+    Array.from(container.children);
+
+    if (currentSort === order) {
+        originalOrder.forEach(item =>
+        container.appendChild(item));
+
+        currentSort = "default";
+        return;
+    }
+
+    if (order === "asc") {
+        items.sort((a, b) =>
+        a.dataset.price - b.dataset.price);
+
+        currentSort = "asc";
+    }
+
+    if (order === "desc") {
+        items.sort((a, b) =>
+        b.dataset.price - a.dataset.price);
+
+        currentSort = "desc";
+    }
+
+    items.forEach(item =>
+    container.appendChild(item));
+}
+
+/* Filters */
+document.querySelectorAll(".category-filter")
+.forEach(box => {
+    box.addEventListener("change", applyFilters);
+});
+
+document.querySelectorAll(".filter-color-circle")
+.forEach(circle => {
+    circle.addEventListener("click", () => {
+        if (circle.classList.contains("active")) {
+            circle.classList.remove("active");
+        } else {
+            document.querySelectorAll(".filter-color-circle")
+            .forEach(c => c.classList.remove("active"));
+
+            circle.classList.add("active");
+        }
+
+        applyFilters();
+    });
+});
+
+document.querySelectorAll(".gender-filter")
+.forEach(g => {
+    g.addEventListener("change", applyFilters);
+});
+
+/* Apply Filters */
+function applyFilters() {
+    const selectedCategories = Array.from(
+        document.querySelectorAll(".category-filter:checked")
+    ).map(c => c.value);
+
+    const selectedGenders = Array.from(
+        document.querySelectorAll(".gender-filter:checked")
+    ).map(g => g.value);
+
+    const activeColorCircle =
+    document.querySelector(".filter-color-circle.active");
+
+    const selectedColor =
+    activeColorCircle
+    ? activeColorCircle.dataset.color
+    : null;
+
+    document.querySelectorAll(".product")
+    .forEach(product => {
+        const category =
+        product.dataset.category;
+
+        const gender =
+        product.dataset.gender;
+
+        const colors =
+        product.dataset.colors.split(",");
+
+        let show = true;
+
+        if (
+            selectedCategories.length > 0 &&
+            !selectedCategories.includes(category)
+        ) {
+            show = false;
+        }
+
+        if (
+            selectedGenders.length > 0 &&
+            !selectedGenders.includes(gender)
+        ) {
+            show = false;
+        }
+
+        if (
+            selectedColor &&
+            !colors.includes(selectedColor)
+        ) {
+            show = false;
+        }
+
+        product.style.display =
+        show ? "block" : "none";
+    });
+}
+</script>
+
+<!-- ========================= INTEGRATION JS ========================= -->
+<script>
+/* Language Dropdown */
+const langBtn = document.getElementById("langBtn");
+const langDropdown = document.getElementById("langDropdown");
+
+if (langBtn && langDropdown) {
+    langBtn.addEventListener("click", function(e) {
+        e.stopPropagation();
+        langDropdown.style.display =
+        langDropdown.style.display === "flex" ? "none" : "flex";
+    });
+
+    langDropdown.addEventListener("click", function(e) {
+        e.stopPropagation();
+    });
+
+    document.addEventListener("click", function() {
+        langDropdown.style.display = "none";
+    });
+
+    document.querySelectorAll("[data-lang]").forEach(function(btn) {
+        btn.addEventListener("click", function() {
+            const lang = this.dataset.lang;
+
+            if (lang === "ar") {
+                document.documentElement.lang = "ar";
+                document.documentElement.dir = "rtl";
+            } else {
+                document.documentElement.lang = "en";
+                document.documentElement.dir = "ltr";
+            }
+
+            langDropdown.style.display = "none";
+        });
+    });
+}
+
+/* Checkout */
+const supabaseUrl = "https://tgnjrlhdrgtchjeczkwp.supabase.co";
+const supabaseKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRnbmpybGhkcmd0Y2hqZWN6a3dwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzYwOTE2NywiZXhwIjoyMDkyMTg1MTY3fQ.Gs7MU7YkdkdhGw6gT-tRFrS9YOCIEYgCQCngHfgABoA";
+const supabaseClient = supabase.createClient(supabaseUrl, supabaseKey);
+
+async function goToCheckout() {
+    const { data } = await supabaseClient.auth.getUser();
+    const user = data.user;
+
+    if (!user) {
+        toast("Please login first to continue checkout.");
+        return;
+    }
+
+    window.location.href = "Checkout Page.html";
+}
+
+function toast(message) {
+    const t = document.getElementById("toast");
+    t.innerText = message;
+    t.classList.add("show");
+    setTimeout(() => {
+        t.classList.remove("show");
+    }, 2200);
+}
+
+</script>
+
+<script src="chat.js"></script>
+
+</body>
+</html>
